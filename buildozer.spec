@@ -10,4 +10,7 @@ android.permissions = READ_EXTERNAL_STORAGE,WRITE_EXTERNAL_STORAGE,INTERNET
 android.api = 30
 android.minapi = 21
 android.archs = arm64-v8a, armeabi-v7a
+android.accept_sdk_license = True
+android.build_tools_version = 33.0.1
+android.ndk = 25b
 icon.filename = icon.png
